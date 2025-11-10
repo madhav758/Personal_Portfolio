@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>madDesign Circle (fixed)</title>
+  <style>
+    html,body { height:100%; margin:0; }
+    body {
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:#100f0f;   /* your background */
+      color:#e63946;        /* controls SVG text color (currentColor) */
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+text {
+  transform-origin: 60px 60px; /* center of circle */
+  animation: spin 8s linear infinite ;
+  
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg) ; }
+  to   { transform: rotate(360deg); }
+}
+
+  </style>
+</head>
+<body>
+  <!-- SVG: text follows a path (path must be a <path>, not <circle>) -->
+  <svg xmlns="http://www.w3.org/2000/svg"
+       xmlns:xlink="http://www.w3.org/1999/xlink"
+       width="260" height="260" viewBox="0 0 120 120" role="img" aria-label="madDesign circle">
+    <title>madDesign</title>
+
+    <defs>
+      <!-- Path that draws a circle centered at 60,60 with r=46.
+           textPath works reliably with <path>. -->
+      <path id="circlePath"
+            d="M106 60
+               a46 46 0 1 0 -92 0
+               a46 46 0 1 0 92 0" />
+    </defs>
+
+    <!-- Optional: show the circle outline faintly for debugging -->
+    <!-- <use xlink:href="#circlePath" href="#circlePath" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1"/> -->
+
+    <text font-family="Segoe Script, 'Brush Script MT', cursive, sans-serif"
+          font-size="12"
+          fill="currentColor">
+      <textPath xlink:href="#circlePath" href="#circlePath" startOffset="0%">
+        madDesign • madDesign • madDesign • madDesign • madDesign • madDesign • madDesign • madDesign •
+      </textPath>
+    </text>
+  </svg>
+</body>
+</html>
