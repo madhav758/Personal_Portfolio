@@ -1,108 +1,129 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
-   <!-- NAVBAR -->
+    <!-- NAVBAR -->
     <nav>
-         <ul >
-                <li class="logo"><a href="/">Mad Designs</a></li>
-               <li class="hideonmobile"><a href="#about">About</a></li> 
-               <li class="hideonmobile"><a href="#skills">Skills</a></li> 
-                <li class="hideonmobile"><a href="#contact">Contact</a></li>
-                <li class="toggle-container">
-                    <div class="toggle">
-                        <input type="checkbox" id="check-nav">
-                        <label for="check-nav" class="dark-mode-toggle"></label>
-                    </div>
-                    
-                </li>  
-                <li onclick="showSidebar()"><a href="#"><i class="fa-solid fa-ellipsis"></i></a></li>  
+        <ul>
+            <li class="logo"><a href="/">Mad Designs</a></li>
+            <li class="hideonmobile"><a href="#about">About</a></li>
+            <li class="hideonmobile"><a href="#skills">Skills</a></li>
+            <li class="hideonmobile"><a href="#contact">Contact</a></li>
+            <li class="toggle-container">
+                <div class="toggle">
+                    <input type="checkbox" id="check-nav">
+                    <label for="check-nav" class="dark-mode-toggle"></label>
+                </div>
+
+            </li>
+            <li onclick="showSidebar()"><a href="#"><i class="fa-solid fa-ellipsis"></i></a></li>
         </ul>
         <ul class="sidebar">
-                <li><a href="/"><i class="fa-solid fa-circle-xmark"></i></a></li>
-               <li><a href="#about">About</a></li> 
-               <li><a href="#skills">Skills</a></li> 
-                <li><a href="#contact">Contact</a></li>
-                <li class="toggle-container">
-                    <div class="toggle">
-                        <input type="checkbox" id="check-sidebar">
-                        <label for="check-sidebar" class="dark-mode-toggle"></label>
-                    </div>
-                </li>  
-                 
+            <li><a href="/"><i class="fa-solid fa-circle-xmark"></i></a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li class="toggle-container">
+                <div class="toggle">
+                    <input type="checkbox" id="check-sidebar">
+                    <label for="check-sidebar" class="dark-mode-toggle"></label>
+                </div>
+            </li>
+
         </ul>
     </nav>
 
     <main>
         <!-- SECTION:1 HERO SECTION -->
-         <section class="hero-section" id="home">
+        <section class="hero-section" id="home">
             <div class="text">
                 <h2>Hi! I'm Shreyansh Madhav</h2>
-                <p>I build stories with code, strategy, and curiosity. Whether it’s solving data puzzles, creating clean digital experiences, or pushing myself in the gym and the arena — I’m obsessed with growth and impact. I believe in learning fast, working smart, and living bold.</p>
-            
+                <p>I build stories with code, strategy, and curiosity. Whether it’s solving data puzzles, creating clean
+                    digital experiences, or pushing myself in the gym and the arena — I’m obsessed with growth and
+                    impact. I believe in learning fast, working smart, and living bold.</p>
+
                 <div class="button">
                     <button>Download Resume</button>
                 </div>
                 <div class="links">
                     <a href="https://instagram.com/yourusername" target="_blank">
-                    <img src="instagram-brands-solid-full.svg" alt="Instagram">
+                        <img src="assets/icons/instagram-brands-solid-full.svg" alt="Instagram">
                     </a>
                     <a href="https://linkedin.com/in/yourusername" target="_blank">
-                        <img src="linkedin.svg" alt="LinkedIn">
+                        <img src="assets/icons/linkedin.svg" alt="LinkedIn">
                     </a>
                     <a href="https://github.com/yourusername" target="_blank">
-                        <img src="github-brands-solid-full.svg" alt="GitHub">
+                        <img src="assets/icons/github-brands-solid-full.svg" alt="GitHub">
                     </a>
                     <a href="mailto:youremail@example.com">
-                        <img src="envelope-solid-full.svg" alt="Email">
+                        <img src="assets/icons/envelope-solid-full.svg" alt="Email">
                     </a>
                 </div>
             </div>
             <div class="headshot">
-                <img src="headshot1.png" alt="profile picture">
+                <img src="assets/images/headshot1.png" alt="profile picture">
             </div>
 
-         </section>
-         <!-- SECTION:2 ABOUT SECTION -->
-          <section class="about" id="about">
+        </section>
+        <!-- SECTION:2 ABOUT SECTION -->
+        <section class="about" id="about">
             <div class="about-content">
                 <div class="about-image">
-                    <img src="chair.jpg" alt="about img">
+                    <img src="assets/images/chair.jpg" alt="about img">
                 </div>
                 <div class="about-text">
                     <h2>About</h2>
-                    <p>I’ve been on quite a journey since the age of 8, when I joined a boarding school with science as my focus and football as my passion. Playing for my school team and competing in tournaments taught me teamwork, resilience, and how to keep pushing forward no matter the odds.
-Later, I moved to Vizag for my 12th grade, where academics took center stage and I sharpened my communication skills — something that continues to help me in every walk of life. Today, I’m pursuing a B.Tech in Electronics & Communication Engineering along with a Master’s in International Relations at JNU, Delhi, blending the precision of engineering with the big-picture thinking of global studies.
-Beyond academics, I love building beautiful, interactive web pages with unique animations. Outside the screen, you’ll often find me with a guitar in hand, or on the mat — since I also compete in wrestling and boxing.</p>
+                    <p>I’ve been on quite a journey since the age of 8, when I joined a boarding school with science as
+                        my focus and football as my passion. Playing for my school team and competing in tournaments
+                        taught me teamwork, resilience, and how to keep pushing forward no matter the odds.
+                        Later, I moved to Vizag for my 12th grade, where academics took center stage and I sharpened my
+                        communication skills — something that continues to help me in every walk of life. Today, I’m
+                        pursuing a B.Tech in Electronics & Communication Engineering along with a Master’s in
+                        International Relations at JNU, Delhi, blending the precision of engineering with the
+                        big-picture thinking of global studies.
+                        Beyond academics, I love building beautiful, interactive web pages with unique animations.
+                        Outside the screen, you’ll often find me with a guitar in hand, or on the mat — since I also
+                        compete in wrestling and boxing.</p>
                     <button>Read More</button>
                 </div>
             </div>
-        
 
 
-          </section>
-          <!-- SECTION:3 SKILLS SECTION -->
-           <section class="skills" id="skills">
+
+        </section>
+        <!-- SECTION:3 SKILLS SECTION -->
+        <section class="skills" id="skills">
             <div class="skills-content">
                 <div class="skill-text">
                     <h2>Skills</h2>
-                    <p>I enjoy solving problems with data and technology, whether it’s building machine learning models, exploring insights through data science, or developing full-stack applications. I focus on learning by doing, experimenting with new tools, and improving through practice. For me, skills aren’t just about what I know today but about staying curious, adapting quickly, and applying what I learn to real challenges.</p>
+                    <p>I enjoy solving problems with data and technology, whether it’s building machine learning models,
+                        exploring insights through data science, or developing full-stack applications. I focus on
+                        learning by doing, experimenting with new tools, and improving through practice. For me, skills
+                        aren’t just about what I know today but about staying curious, adapting quickly, and applying
+                        what I learn to real challenges.</p>
                 </div>
                 <div class="skill-bar">
                     <div class="skill">
                         <i class="fa-solid fa-robot"></i>
                         <span>Machine Learning/AI</span>
-                         <div class="progress-bar">
+                        <div class="progress-bar">
                             <div class="progress" style="width: 85%;"></div>
                         </div>
                     </div>
@@ -111,7 +132,7 @@ Beyond academics, I love building beautiful, interactive web pages with unique a
                         <i class="fa-solid fa-chart-line"></i>
                         <span>Data Science</span>
                         <div class="progress-bar">
-                        <div class="progress" style="width: 75%;"></div>
+                            <div class="progress" style="width: 75%;"></div>
                         </div>
                     </div>
 
@@ -119,59 +140,63 @@ Beyond academics, I love building beautiful, interactive web pages with unique a
                         <i class="fa-solid fa-code"></i>
                         <span>Full Stack</span>
                         <div class="progress-bar">
-                        <div class="progress" style="width: 65%;"></div>
+                            <div class="progress" style="width: 65%;"></div>
                         </div>
                     </div>
                 </div>
             </div>
 
-           </section>
-           <!-- SECTION:4 CERTIFICATION SECTION -->
-            <section class="certification">
-                <h2>Certifications.</h2>
-                <div class="card-container">
-                    <div class="card">
-                        <img src="full-stack.png" alt="full stack certificate">
-                        <div class="card-content">
-                            <h3>Full Stack</h3>
-                            <p>I completed a certified training in Full Stack Development, where I learned to build and deploy web applications using modern tools and frameworks.</p>
-                        </div>
-                        <a href="full-stack.png" class="btn" target="_blank">View</a>
+        </section>
+        <!-- SECTION:4 CERTIFICATION SECTION -->
+        <section class="certification">
+            <h2>Certifications.</h2>
+            <div class="card-container">
+                <div class="card">
+                    <img src="assets/images/full-stack.png" alt="full stack certificate">
+                    <div class="card-content">
+                        <h3>Full Stack</h3>
+                        <p>I completed a certified training in Full Stack Development, where I learned to build and
+                            deploy web applications using modern tools and frameworks.</p>
                     </div>
-                    <div class="card">
-                        <img src="data-science.png" alt="data science certificate">
-                        <div class="card-content">
-                            <h3>Data Science</h3>
-                            <p>I completed an internship and training in Data Science, gaining hands-on experience in data analysis, visualization, and machine learning.</p>
-                        </div>
-                        <a href="data-science.png" class="btn" target="_blank">View</a>
-                    </div>
-                    <div class="card">
-                        <img src="full-stack.png" alt="full stack certificate">
-                        <div class="card-content">
-                            <h3>Full Stack</h3>
-                            <p>I completed a certified training in Full Stack Development, where I learned to build and deploy web applications using modern tools and frameworks.</p>
-                        </div>
-                        <a href="full-stack.png" class="btn" target="_blank">View</a>
-                    </div>
+                    <a href="assets/images/full-stack.png" class="btn" target="_blank">View</a>
                 </div>
-           </section>
-           <!-- SECTION:4 PROJECT -->
-            <section class="project">
-                <div class="project-container">
-                    <header>
+                <div class="card">
+                    <img src="assets/images/data-science.png" alt="data science certificate">
+                    <div class="card-content">
+                        <h3>Data Science</h3>
+                        <p>I completed an internship and training in Data Science, gaining hands-on experience in data
+                            analysis, visualization, and machine learning.</p>
+                    </div>
+                    <a href="assets/images/data-science.png" class="btn" target="_blank">View</a>
+                </div>
+                <div class="card">
+                    <img src="assets/images/full-stack.png" alt="full stack certificate">
+                    <div class="card-content">
+                        <h3>Full Stack</h3>
+                        <p>I completed a certified training in Full Stack Development, where I learned to build and
+                            deploy web applications using modern tools and frameworks.</p>
+                    </div>
+                    <a href="assets/images/full-stack.png" class="btn" target="_blank">View</a>
+                </div>
+            </div>
+        </section>
+        <!-- SECTION:4 PROJECT -->
+        <section class="project">
+            <div class="project-container">
+                <header>
                     <p class="small">My</p>
                     <h2>Projects</h2>
-		        </header>
+                </header>
                 <ul class="gallery">
                     <li>
                         <figure>
-                            <a href="#"><img src="inventory.jpg" alt="Full-stack Projects"></a>
+                            <a href="#"><img src="assets/images/inventory.jpg" alt="Full-stack Projects"></a>
                             <figcaption>
                                 <main>
                                     <p class="small">DATA SCIENCE</p>
                                     <h3>Inventory Management</h3>
-                                    <p>Inventory management system using JSON to track items, update sales, apply discounts, and calculate GST.</p>
+                                    <p>Inventory management system using JSON to track items, update sales, apply
+                                        discounts, and calculate GST.</p>
                                 </main>
 
                                 <footer>
@@ -187,7 +212,7 @@ Beyond academics, I love building beautiful, interactive web pages with unique a
                     </li>
                     <li>
                         <figure>
-                            <a href="#"><img src="gallery1.jpg" alt="Full-stack Projects"></a>
+                            <a href="#"><img src="assets/images/gallery1.jpg" alt="Full-stack Projects"></a>
                             <figcaption>
                                 <main>
                                     <p class="small">FULL STACK</p>
@@ -208,12 +233,13 @@ Beyond academics, I love building beautiful, interactive web pages with unique a
                     </li>
                     <li>
                         <figure>
-                            <a href="#"><img src="advertisement.jpg" alt="Full-stack Projects"></a>
+                            <a href="#"><img src="assets/images/advertisement.jpg" alt="Full-stack Projects"></a>
                             <figcaption>
                                 <main>
                                     <p class="small">DATA SCIENCE</p>
 
-                                    <p>Predicted sales using linear regression by analyzing advertising spend across TV, radio, and newspaper channels.</p>
+                                    <p>Predicted sales using linear regression by analyzing advertising spend across TV,
+                                        radio, and newspaper channels.</p>
                                 </main>
 
                                 <footer>
@@ -229,12 +255,13 @@ Beyond academics, I love building beautiful, interactive web pages with unique a
                     </li>
                     <li>
                         <figure>
-                            <a href="#"><img src="flight.jpg" alt=""></a>
+                            <a href="#"><img src="assets/images/flight.jpg" alt=""></a>
                             <figcaption>
                                 <main>
                                     <p class="small">DATA SCIENCE</p>
-                                    
-                                    <p>Forecasted monthly airline passenger traffic using time series analysis to identify travel demand patterns and trends.</p>
+
+                                    <p>Forecasted monthly airline passenger traffic using time series analysis to
+                                        identify travel demand patterns and trends.</p>
                                 </main>
 
                                 <footer>
@@ -250,12 +277,13 @@ Beyond academics, I love building beautiful, interactive web pages with unique a
                     </li>
                     <li>
                         <figure>
-                            <a href="#"><img src="house.jpg" alt="Full-stack Projects"></a>
+                            <a href="#"><img src="assets/images/house.jpg" alt="Full-stack Projects"></a>
                             <figcaption>
                                 <main>
                                     <p class="small">DATA SCIENCE</p>
-                                    
-                                    <p>Predicted housing prices using regression, preprocessing, multicollinearity analysis, and feature selection for accurate results.</p>
+
+                                    <p>Predicted housing prices using regression, preprocessing, multicollinearity
+                                        analysis, and feature selection for accurate results.</p>
                                 </main>
 
                                 <footer>
@@ -271,11 +299,11 @@ Beyond academics, I love building beautiful, interactive web pages with unique a
                     </li>
                     <li>
                         <figure>
-                            <a href="#"><img src="hate.jpg" alt="Full-stack Projects"></a>
+                            <a href="#"><img src="assets/images/hate.jpg" alt="Full-stack Projects"></a>
                             <figcaption>
                                 <main>
                                     <p class="small">DATA SCIENCE</p>
-            
+
                                     <p>detects hate comments by using different ML algorithms.</p>
                                 </main>
 
@@ -291,45 +319,46 @@ Beyond academics, I love building beautiful, interactive web pages with unique a
                         </figure>
                     </li>
                 </ul>
-                </div>
+            </div>
 
-           </section>
-           <!-- SECTION:4 CONTACT -->
-            <section class="contact" id="contact">
-                <div class="contact-content">
-                    <div class="contact-text">
-                        <h2>Contact</h2>
-                    </div>
-                    <form class="contact-input">
-                        <label for="name">Name</label>
-                        <input type="text" id="name"  input>
-                        
-
-                        <label for="email">Email</label>
-                        <input type="email" id="email"  input>
-
-                        <label for="message">Message</label>
-                        <textarea id="message" cols="30" rows="10"></textarea>
-                        
-                        <button type="submit" class="submit">Send Message</button>
-                    </form>
+        </section>
+        <!-- SECTION:4 CONTACT -->
+        <section class="contact" id="contact">
+            <div class="contact-content">
+                <div class="contact-text">
+                    <h2>Contact</h2>
                 </div>
-           </section>
-           <!-- SECTION:5 FOOTER -->
-            <section class="footer">
-                <div class="footer-content">
-                    <button class="call"> Call us</button>
-                    <button class="email">Email us</button>
-                </div>
-           </section>
-           
+                <form class="contact-input">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" input>
+
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" input>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" cols="30" rows="10"></textarea>
+
+                    <button type="submit" class="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+        <!-- SECTION:5 FOOTER -->
+        <section class="footer">
+            <div class="footer-content">
+                <button class="call"> Call us</button>
+                <button class="email">Email us</button>
+            </div>
+        </section>
+
     </main>
-    
+
     <script>
-        function showSidebar(){
+        function showSidebar() {
             const sidebar = document.querySelector('.sidebar');
-            sidebar.style.display='flex'
+            sidebar.style.display = 'flex'
         }
     </script>
 </body>
+
 </html>
